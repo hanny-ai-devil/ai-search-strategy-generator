@@ -1,0 +1,14 @@
+django 
+djangorestframework 
+django-cors-headers 
+pymongo 
+python-dotenv 
+langchain 
+langchain-core 
+langchain-community 
+langgraph 
+langsmith 
+langchain-groq 
+langchain-google-genai 
+langchain-ollama 
+pydantic
